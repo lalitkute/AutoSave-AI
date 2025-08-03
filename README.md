@@ -76,7 +76,7 @@ autosave-ai/
 
 1. Clone the Repository
 
-git clone https://github.com/aaryanpawar16/autosave-ai.git
+git clone https://github.com/lalitkute/autosave-ai.git
 cd autosave-ai
 
 2. Backend (FastAPI)
@@ -117,4 +117,5 @@ Or directly input through the web UI in the form.
 ☁️ Cloud storage of historical data
 
 👤 User authentication
+
 
